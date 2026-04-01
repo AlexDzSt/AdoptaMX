@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Entornos virtuales
+env/
+venv/
+.venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Base de datos / credenciales
+db.py.local
+
+# Documentos generados en tiempo de ejecución
+documentos/*.pdf
+
+# Build / distribución
+build/
+dist/
+*.egg-info/
+
+# Flet / Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+flutter_build/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
